@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MillesVC Custom Store — Ropa personalizada para marcas, equipos y personas con estilo. Polerones, poleras, gorros y más." />
+  <title>MillesVC Custom Store — Ropa Personalizada Premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-milles">Milles</span><span class="logo-vc">VC</span>
+        <span class="logo-sub">Custom Store</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#catalogo" class="nav-link">Catálogo</a>
+        <a href="#personalizar" class="nav-link">Personalizar</a>
+        <a href="#agenda" class="nav-link">Agenda</a>
+        <a href="#envios" class="nav-link">Envíos</a>
+        <a href="#negocios" class="nav-link">Para Negocios</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+        <a href="#" class="btn-whatsapp-nav" id="btnNavWhatsapp">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Pedir por WhatsApp
+        </a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="hero-grain"></div>
+      <div class="hero-gradient"></div>
+    </div>
+
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="hero-eyebrow reveal">— Diseño. Personalización. Identidad.</span>
+        <h1 class="hero-title reveal">
+          Ropa personalizada<br />
+          para marcas, equipos<br />
+          <em>y personas con estilo.</em>
+        </h1>
+        <p class="hero-subtitle reveal">
+          Crea polerones, poleras, gorros y prendas únicas con diseño personalizado, pedidos por WhatsApp, agenda de atención y envíos a todo Chile.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#catalogo" class="btn-primary">Ver catálogo</a>
+          <a href="#personalizar" class="btn-secondary">Personalizar prenda</a>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <span class="stat-num">+200</span>
+            <span class="stat-label">Prendas creadas</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">3–5</span>
+            <span class="stat-label">Días de entrega</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Personalizable</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-product reveal">
+        <div class="product-card-hero">
+          <div class="product-badge">Más vendido</div>
+          <div class="product-visual">
+            <svg viewBox="0 0 280 320" xmlns="http://www.w3.org/2000/svg" class="hoodie-svg">
+              <!-- Hoodie silhouette -->
+              <defs>
+                <linearGradient id="hoodieGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#1a1a1a"/>
+                  <stop offset="100%" style="stop-color:#0a0a0a"/>
+                </linearGradient>
+                <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" style="stop-color:#C8A96A;stop-opacity:0"/>
+                  <stop offset="50%" style="stop-color:#C8A96A;stop-opacity:1"/>
+                  <stop offset="100%" style="stop-color:#C8A96A;stop-opacity:0"/>
+                </linearGradient>
+              </defs>
+              <!-- Body -->
+              <path d="M60 80 L30 110 L20 200 L40 205 L45 290 L235 290 L240 205 L260 200 L250 110 L220 80 C210 70 195 60 180 58 L160 55 C155 75 145 85 140 88 C135 85 125 75 120 55 L100 58 C85 60 70 70 60 80Z" fill="url(#hoodieGrad)" stroke="#2a2a2a" stroke-width="1"/>
+              <!-- Hood -->
+              <path d="M120 55 C120 40 125 25 140 20 C155 25 160 40 160 55 C155 75 145 85 140 88 C135 85 125 75 120 55Z" fill="#151515" stroke="#2a2a2a" stroke-width="1"/>
+              <!-- Kangaroo pocket -->
+              <path d="M95 200 C95 185 105 178 140 178 C175 178 185 185 185 200 L185 240 L95 240Z" fill="#151515" stroke="#2a2a2a" stroke-width="1"/>
+              <!-- Drawstrings -->
+              <line x1="133" y1="88" x2="125" y2="145" stroke="#C8A96A" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="147" y1="88" x2="155" y2="145" stroke="#C8A96A" stroke-width="1.5" stroke-linecap="round"/>
+              <!-- Embroidery / Logo area -->
+              <text x="140" y="165" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#C8A96A" letter-spacing="3" font-weight="400">MVC</text>
+              <!-- Ribbing bottom -->
+              <rect x="45" y="282" width="190" height="8" rx="2" fill="#151515"/>
+              <!-- Cuff left -->
+              <rect x="18" y="196" width="24" height="8" rx="2" fill="#151515"/>
+              <!-- Cuff right -->
+              <rect x="238" y="196" width="24" height="8" rx="2" fill="#151515"/>
+              <!-- Subtle shine -->
+              <path d="M80 90 Q120 75 140 80 Q100 95 80 90Z" fill="white" opacity="0.03"/>
+            </svg>
+          </div>
+          <div class="product-info-hero">
+            <div class="product-status available">
+              <span class="status-dot"></span> Disponible
+            </div>
+            <h3>Polerón Oversize Personalizado</h3>
+            <div class="product-meta">
+              <span class="price">Desde $24.990 CLP</span>
+              <span class="delivery">⏱ 3 a 5 días hábiles</span>
+            </div>
+            <a href="#personalizar" class="btn-product-hero">Personalizar ahora →</a>
+          </div>
+        </div>
+
+        <!-- Floating tags -->
+        <div class="float-tag tag-1">Bordado premium</div>
+        <div class="float-tag tag-2">Tallas XS — XXL</div>
+        <div class="float-tag tag-3">Envío a todo Chile</div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BENEFICIOS
+  ============================================================ -->
+  <section class="benefits" id="beneficios">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">¿Por qué elegirnos?</span>
+        <h2 class="section-title">Una experiencia de compra<br /><em>pensada para ti</em></h2>
+      </div>
+
+      <div class="benefits-grid">
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <h3>Diseño personalizado</h3>
+          <p>El cliente puede elegir prenda, talla, color, texto, logo o estilo visual. Cada prenda es única.</p>
+          <div class="card-line"></div>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          </div>
+          <h3>Pedidos por WhatsApp</h3>
+          <p>Cada solicitud genera un mensaje claro y ordenado para responder rápido. Sin perder ningún pedido.</p>
+          <div class="card-line"></div>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <h3>Agenda de atención</h3>
+          <p>Permite coordinar asesorías, retiros, consultas de tallas o pedidos especiales en el horario que te acomoda.</p>
+          <div class="card-line"></div>
+        </div>
+
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12H19M12 5l7 7-7 7"/></svg>
+          </div>
+          <h3>Envíos organizados</h3>
+          <p>Muestra opciones de retiro, envío local, envío a regiones y seguimiento de tu pedido en tiempo real.</p>
+          <div class="card-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CATÁLOGO
+  ============================================================ -->
+  <section class="catalog" id="catalogo">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Catálogo</span>
+        <h2 class="section-title">Prendas que cuentan<br /><em>tu historia</em></h2>
+      </div>
+
+      <!-- Filtros -->
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="polerones">Polerones</button>
+        <button class="filter-btn" data-filter="poleras">Poleras</button>
+        <button class="filter-btn" data-filter="accesorios">Accesorios</button>
+        <button class="filter-btn" data-filter="packs">Packs</button>
+      </div>
+
+      <!-- Grid de productos -->
+      <div class="products-grid" id="productsGrid">
+
+        <!-- Producto 1 -->
+        <div class="product-card reveal" data-category="polerones">
+          <div class="product-img-wrap">
+            <div class="product-img" style="background:#111">
+              <svg viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg">
+                <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1c1c1c"/><stop offset="100%" stop-color="#0d0d0d"/></linearGradient></defs>
+                <path d="M45 60 L20 85 L12 155 L30 160 L34 218 L166 218 L170 160 L188 155 L180 85 L155 60 C148 53 138 46 130 44 L118 42 C115 57 108 65 100 68 C92 65 85 57 82 42 L70 44 C62 46 52 53 45 60Z" fill="url(#g1)" stroke="#2a2a2a" stroke-width="0.8"/>
+                <path d="M82 42 C82 30 88 19 100 15 C112 19 118 30 118 42 C115 57 108 65 100 68 C92 65 85 57 82 42Z" fill="#0a0a0a" stroke="#2a2a2a" stroke-width="0.8"/>
+                <path d="M68 152 C68 143 76 138 100 138 C124 138 132 143 132 152 L132 182 L68 182Z" fill="#0a0a0a" stroke="#2a2a2a" stroke-width="0.5"/>
+                <line x1="96" y1="68" x2="90" y2="108" stroke="#C8A96A" stroke-width="1.2" stroke-linecap="round"/>
+                <line x1="104" y1="68" x2="110" y2="108" stroke="#C8A96A" stroke-width="1.2" stroke-linecap="round"/>
+                <text x="100" y="128" text-anchor="middle" font-family="Georgia" font-size="8" fill="#C8A96A" letter-spacing="3">MVC</text>
+                <rect x="34" y="212" width="132" height="6" rx="1.5" fill="#0a0a0a"/>
+              </svg>
+            </div>
+            <div class="product-overlay">
+              <a href="#personalizar" class="btn-overlay">Personalizar</a>
+            </div>
+            <span class="product-tag">Bestseller</span>
+          </div>
+          <div class="product-details">
+            <span class="product-category">Polerones</span>
+            <h4 class="product-name">Polerón Oversize Personalizado</h4>
+            <p class="product-desc">Polerón premium unisex. Bordado o estampado. Todas las tallas.</p>
+            <div class="product-footer">
+              <span class="product-price">$24.990</span>
+              <div class="product-actions">
+                <a href="#personalizar" class="btn-card-sec">Personalizar</a>
+                <a href="#" class="btn-card-pri catalog-order" data-product="Polerón Oversize Personalizado" data-price="$24.990">Pedir</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Producto 2 -->
+        <div class="product-card reveal" data-category="poleras">
+          <div class="product-img-wrap">
+            <div class="product-img" style="background:#F2EDE6">
+              <svg viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg">
+                <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f5f0ea"/><stop offset="100%" stop-color="#e8e0d6"/></linearGradient></defs>
+                <path d="M50 55 L22 80 L14 150 L32 155 L35 210 L165 210 L168 155 L186 150 L178 80 L150 55 C140 44 120 36 100 36 C80 36 60 44 50 55Z" fill="url(#g2)" stroke="#d0c8bc" stroke-width="0.8"/>
+                <!-- Neckline -->
+                <ellipse cx="100" cy="50" rx="22" ry="14" fill="#e8e0d6" stroke="#d0c8bc" stroke-width="0.8"/>
+                <!-- Graphic print -->
+                <circle cx="100" cy="115" r="28" fill="none" stroke="#5A3E2B" stroke-width="1.5" stroke-dasharray="4 2"/>
+                <text x="100" y="112" text-anchor="middle" font-family="Georgia" font-size="9" fill="#5A3E2B" letter-spacing="2">CUSTOM</text>
+                <text x="100" y="124" text-anchor="middle" font-family="Georgia" font-size="7" fill="#5A3E2B" letter-spacing="4">STUDIO</text>
+                <rect x="35" y="204" width="130" height="6" rx="1.5" fill="#e0d8d0"/>
+              </svg>
+            </div>
+            <div class="product-overlay">
+              <a href="#personalizar" class="btn-overlay">Personalizar</a>
+            </div>
+          </div>
+          <div class="product-details">
+            <span class="product-category">Poleras</span>
+            <h4 class="product-name">Polera Básica Estampada</h4>
+            <p class="product-desc">100% algodón. Estampado DTF de alta calidad y durabilidad.</p>
+            <div class="product-footer">
+              <span class="product-price">$12.990</span>
+              <div class="product-actions">
+                <a href="#personalizar" class="btn-card-sec">Personalizar</a>
+                <a href="#" class="btn-card-pri catalog-order" data-product="Polera Básica Estampada" data-price="$12.990">Pedir</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Producto 3 -->
+        <div class="product-card reveal" data-category="accesorios">
+          <div class="product-img-wrap">
+            <div class="product-img" style="background:#1a1410">
+              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2a1f14"/><stop offset="100%" stop-color="#1a1208"/></linearGradient></defs>
+                <!-- Beanie shape -->
+                <path d="M35 130 Q35 80 100 70 Q165 80 165 130 L165 165 Q165 175 155 175 L45 175 Q35 175 35 165Z" fill="url(#g3)" stroke="#3a2a18" stroke-width="1"/>
+                <!-- Knit texture lines -->
+                <line x1="55" y1="130" x2="55" y2="170" stroke="#3a2a18" stroke-width="1" opacity="0.6"/>
+                <line x1="75" y1="120" x2="75" y2="170" stroke="#3a2a18" stroke-width="1" opacity="0.6"/>
+                <line x1="95" y1="118" x2="95" y2="170" stroke="#3a2a18" stroke-width="1" opacity="0.6"/>
+                <line x1="115" y1="118" x2="115" y2="170" stroke="#3a2a18" stroke-width="1" opacity="0.6"/>
+                <line x1="135" y1="120" x2="135" y2="170" stroke="#3a2a18" stroke-width="1" opacity="0.6"/>
+                <line x1="155" y1="130" x2="155" y2="170" stroke="#3a2a18" stroke-width="1" opacity="0.6"/>
+                <!-- Fold/brim -->
+                <path d="M35 148 Q35 138 100 136 Q165 138 165 148 L165 165 Q165 175 155 175 L45 175 Q35 175 35 165Z" fill="#120e08" stroke="#3a2a18" stroke-width="0.8"/>
+                <!-- Logo embroidery -->
+                <text x="100" y="165" text-anchor="middle" font-family="Georgia" font-size="8" fill="#C8A96A" letter-spacing="3">MVC</text>
+                <!-- Pom pom -->
+                <circle cx="100" cy="75" r="12" fill="#C8A96A" opacity="0.9"/>
+                <circle cx="96" cy="72" r="4" fill="#D8B87A" opacity="0.6"/>
+              </svg>
+            </div>
+            <div class="product-overlay">
+              <a href="#personalizar" class="btn-overlay">Personalizar</a>
+            </div>
+            <span class="product-tag new">Nuevo</span>
+          </div>
+          <div class="product-details">
+            <span class="product-category">Accesorios</span>
+            <h4 class="product-name">Gorro Bordado Premium</h4>
+            <p class="product-desc">Gorro tejido de alta calidad. Bordado personalizado con tu logo o texto.</p>
+            <div class="product-footer">
+              <span class="product-price">$9.990</span>
+              <div class="product-actions">
+                <a href="#personalizar" class="btn-card-sec">Personalizar</a>
+                <a href="#" class="btn-card-pri catalog-order" data-product="Gorro Bordado Premium" data-price="$9.990">Pedir</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Producto 4 -->
+        <div class="product-card reveal" data-category="accesorios">
+          <div class="product-img-wrap">
+            <div class="product-img" style="background:#e8e2d8">
+              <svg viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg">
+                <defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ede6d8"/><stop offset="100%" stop-color="#ddd4c0"/></linearGradient></defs>
+                <!-- Tote bag body -->
+                <path d="M40 90 L40 200 Q40 212 52 212 L148 212 Q160 212 160 200 L160 90 Z" fill="url(#g4)" stroke="#c8bea8" stroke-width="1"/>
+                <!-- Handles -->
+                <path d="M70 90 Q70 55 100 50 Q130 55 130 90" fill="none" stroke="#b0a490" stroke-width="6" stroke-linecap="round"/>
+                <!-- Graphic on bag -->
+                <rect x="65" y="120" width="70" height="60" rx="3" fill="none" stroke="#5A3E2B" stroke-width="1.2"/>
+                <text x="100" y="148" text-anchor="middle" font-family="Georgia" font-size="11" fill="#5A3E2B" letter-spacing="1" font-style="italic">Custom</text>
+                <text x="100" y="163" text-anchor="middle" font-family="Georgia" font-size="7" fill="#5A3E2B" letter-spacing="4">STUDIO</text>
+                <!-- Stitch detail -->
+                <path d="M40 90 L160 90" stroke="#c8bea8" stroke-width="1.5" stroke-dasharray="4 3"/>
+              </svg>
+            </div>
+            <div class="product-overlay">
+              <a href="#personalizar" class="btn-overlay">Personalizar</a>
+            </div>
+          </div>
+          <div class="product-details">
+            <span class="product-category">Accesorios</span>
+            <h4 class="product-name">Tote Bag Personalizada</h4>
+            <p class="product-desc">Tela canvas resistente. Serigrafia o vinilo textil. Ideal para marcas.</p>
+            <div class="product-footer">
+              <span class="product-price">$8.490</span>
+              <div class="product-actions">
+                <a href="#personalizar" class="btn-card-sec">Personalizar</a>
+                <a href="#" class="btn-card-pri catalog-order" data-product="Tote Bag Personalizada" data-price="$8.490">Pedir</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Producto 5 -->
+        <div class="product-card reveal" data-category="polerones">
+          <div class="product-img-wrap">
+            <div class="product-img" style="background:#1e1020">
+              <svg viewBox="0 0 220 230" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="g5a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1e1020"/><stop offset="100%" stop-color="#120a18"/></linearGradient>
+                  <linearGradient id="g5b" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2a1030"/><stop offset="100%" stop-color="#1a0a20"/></linearGradient>
+                </defs>
+                <!-- Left hoodie -->
+                <path d="M20 65 L5 88 L0 155 L16 158 L18 215 L108 215 L108 65 C95 55 80 48 70 46 L60 44 C57 58 51 66 45 68 C39 66 33 58 30 44 L20 46 C12 48 4 55 20 65Z" fill="url(#g5a)" stroke="#2a1a30" stroke-width="0.8"/>
+                <!-- Right hoodie -->
+                <path d="M200 65 L215 88 L220 155 L204 158 L202 215 L112 215 L112 65 C125 55 140 48 150 46 L160 44 C163 58 169 66 175 68 C181 66 187 58 190 44 L200 46 C208 48 216 55 200 65Z" fill="url(#g5b)" stroke="#3a1a40" stroke-width="0.8"/>
+                <!-- Hearts -->
+                <text x="65" y="140" text-anchor="middle" font-size="22" fill="#C8A96A" opacity="0.8">♡</text>
+                <text x="155" y="140" text-anchor="middle" font-size="22" fill="#C8A96A" opacity="0.8">♡</text>
+                <text x="110" y="150" text-anchor="middle" font-family="Georgia" font-size="7" fill="#C8A96A" letter-spacing="1" opacity="0.7">FOREVER</text>
+              </svg>
+            </div>
+            <div class="product-overlay">
+              <a href="#personalizar" class="btn-overlay">Personalizar</a>
+            </div>
+            <span class="product-tag">Popular</span>
+          </div>
+          <div class="product-details">
+            <span class="product-category">Polerones</span>
+            <h4 class="product-name">Polerón Parejas</h4>
+            <p class="product-desc">Set de 2 polerones a juego. Colores complementarios con diseño coordinado.</p>
+            <div class="product-footer">
+              <span class="product-price">$44.990 set</span>
+              <div class="product-actions">
+                <a href="#personalizar" class="btn-card-sec">Personalizar</a>
+                <a href="#" class="btn-card-pri catalog-order" data-product="Polerón Parejas (set x2)" data-price="$44.990">Pedir</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Producto 6 -->
+        <div class="product-card reveal" data-category="poleras">
+          <div class="product-img-wrap">
+            <div class="product-img" style="background:#0d1a12">
+              <svg viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg">
+                <defs><linearGradient id="g6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f1f14"/><stop offset="100%" stop-color="#081008"/></linearGradient></defs>
+                <path d="M50 52 L22 78 L14 148 L32 153 L35 210 L165 210 L168 153 L186 148 L178 78 L150 52 C140 42 120 34 100 34 C80 34 60 42 50 52Z" fill="url(#g6)" stroke="#1a2e1a" stroke-width="0.8"/>
+                <ellipse cx="100" cy="46" rx="20" ry="12" fill="#081408" stroke="#1a2e1a" stroke-width="0.8"/>
+                <!-- Team number -->
+                <text x="100" y="128" text-anchor="middle" font-family="Georgia" font-size="38" fill="none" stroke="#C8A96A" stroke-width="1" letter-spacing="-2" opacity="0.9">11</text>
+                <text x="100" y="150" text-anchor="middle" font-family="Georgia" font-size="8" fill="#C8A96A" letter-spacing="5">TEAM</text>
+              </svg>
+            </div>
+            <div class="product-overlay">
+              <a href="#personalizar" class="btn-overlay">Personalizar</a>
+            </div>
+          </div>
+          <div class="product-details">
+            <span class="product-category">Poleras</span>
+            <h4 class="product-name">Polera Team / Grupo</h4>
+            <p class="product-desc">Para equipos deportivos, grupos de trabajo o eventos. Precio especial por cantidad.</p>
+            <div class="product-footer">
+              <span class="product-price">Desde $8.990 c/u</span>
+              <div class="product-actions">
+                <a href="#personalizar" class="btn-card-sec">Personalizar</a>
+                <a href="#" class="btn-card-pri catalog-order" data-product="Polera Team / Grupo" data-price="Desde $8.990 c/u">Pedir</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Producto 7 -->
+        <div class="product-card reveal" data-category="poleras">
+          <div class="product-img-wrap">
+            <div class="product-img" style="background:#F5EDE0">
+              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <defs><linearGradient id="g7" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8f0e4"/><stop offset="100%" stop-color="#ede0cc"/></linearGradient></defs>
+                <!-- Crop top body -->
+                <path d="M50 58 L28 80 L22 130 L38 134 L40 168 L160 168 L162 134 L178 130 L172 80 L150 58 C140 46 122 38 100 38 C78 38 60 46 50 58Z" fill="url(#g7)" stroke="#d8ccb8" stroke-width="0.8"/>
+                <!-- Neckline - wide crop top style -->
+                <path d="M68 48 Q100 32 132 48" fill="none" stroke="#d8ccb8" stroke-width="1.5" stroke-linecap="round"/>
+                <!-- Minimalist graphic -->
+                <line x1="72" y1="95" x2="128" y2="95" stroke="#5A3E2B" stroke-width="0.8"/>
+                <text x="100" y="111" text-anchor="middle" font-family="Georgia" font-size="7" fill="#5A3E2B" letter-spacing="4" font-style="italic">minimal</text>
+                <line x1="72" y1="120" x2="128" y2="120" stroke="#5A3E2B" stroke-width="0.8"/>
+                <rect x="38" y="162" width="124" height="6" rx="1.5" fill="#e8dccc"/>
+              </svg>
+            </div>
+            <div class="product-overlay">
+              <a href="#personalizar" class="btn-overlay">Personalizar</a>
+            </div>
+            <span class="product-tag new">Nuevo</span>
+          </div>
+          <div class="product-details">
+            <span class="product-category">Poleras</span>
+            <h4 class="product-name">Crop Top Personalizado</h4>
+            <p class="product-desc">Tela suave y liviana. Estampado o bordado. Ideal para marcas femeninas.</p>
+            <div class="product-footer">
+              <span class="product-price">$11.490</span>
+              <div class="product-actions">
+                <a href="#personalizar" class="btn-card-sec">Personalizar</a>
+                <a href="#" class="btn-card-pri catalog-order" data-product="Crop Top Personalizado" data-price="$11.490">Pedir</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Producto 8 -->
+        <div class="product-card reveal" data-category="packs">
+          <div class="product-img-wrap">
+            <div class="product-img" style="background:#111">
+              <svg viewBox="0 0 220 240" xmlns="http://www.w3.org/2000/svg">
+                <!-- Pack: polera + gorro + tote -->
+                <defs><linearGradient id="g8" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a1a1a"/><stop offset="100%" stop-color="#0a0a0a"/></linearGradient></defs>
+                <!-- Tote in back -->
+                <path d="M80 70 L80 175 Q80 185 90 185 L160 185 Q170 185 170 175 L170 70 Z" fill="#1c1208" stroke="#3a2a18" stroke-width="0.8"/>
+                <path d="M100 70 Q100 48 120 44 Q140 48 140 70" fill="none" stroke="#2a1a08" stroke-width="5" stroke-linecap="round"/>
+                <!-- Hoodie in front -->
+                <path d="M30 75 L10 96 L5 156 L20 160 L23 215 L130 215 L133 160 L148 156 L143 96 L123 75 C116 68 104 60 93 58 L84 56 C81 68 76 74 70 77 C64 74 59 68 56 56 L47 58 C36 60 24 68 30 75Z" fill="url(#g8)" stroke="#2a2a2a" stroke-width="0.8"/>
+                <path d="M56 56 C56 45 62 34 70 30 C78 34 84 45 84 56 C81 68 76 74 70 77 C64 74 59 68 56 56Z" fill="#080808" stroke="#2a2a2a" stroke-width="0.8"/>
+                <!-- Logo -->
+                <text x="70" y="148" text-anchor="middle" font-family="Georgia" font-size="7" fill="#C8A96A" letter-spacing="3">MVC</text>
+                <!-- Star badge -->
+                <text x="165" y="50" font-size="20" fill="#C8A96A" text-anchor="middle">✦</text>
+                <text x="165" y="64" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#C8A96A" letter-spacing="1">PACK</text>
+              </svg>
+            </div>
+            <div class="product-overlay">
+              <a href="#personalizar" class="btn-overlay">Personalizar</a>
+            </div>
+            <span class="product-tag">Pack</span>
+          </div>
+          <div class="product-details">
+            <span class="product-category">Packs</span>
+            <h4 class="product-name">Pack Marca Emprendimiento</h4>
+            <p class="product-desc">Polerón + Polera + Gorro. Todo a juego con tu marca. Precio especial de lanzamiento.</p>
+            <div class="product-footer">
+              <span class="product-price">$52.990 pack</span>
+              <div class="product-actions">
+                <a href="#personalizar" class="btn-card-sec">Personalizar</a>
+                <a href="#" class="btn-card-pri catalog-order" data-product="Pack Marca Emprendimiento" data-price="$52.990">Pedir</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /products-grid -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PERSONALIZADOR
+  ============================================================ -->
+  <section class="customizer" id="personalizar">
+    <div class="section-container">
+      <div class="customizer-inner">
+        <div class="customizer-info reveal">
+          <span class="section-tag">Personaliza</span>
+          <h2 class="section-title">Diseña tu<br /><em>prenda ideal</em></h2>
+          <p>Completa el formulario con los detalles de tu pedido y recibiremos tu solicitud directamente por WhatsApp. Te responderemos en menos de 24 horas.</p>
+          <ul class="customizer-perks">
+            <li>✦ Bordado de alta precisión</li>
+            <li>✦ Estampado DTF full color</li>
+            <li>✦ Vinilo textil resistente</li>
+            <li>✦ Diseño gráfico incluido</li>
+          </ul>
+        </div>
+
+        <form class="customizer-form reveal" id="customizerForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="custName">Nombre</label>
+              <input type="text" id="custName" placeholder="Tu nombre" required />
+            </div>
+            <div class="form-group">
+              <label for="custGarment">Tipo de prenda</label>
+              <select id="custGarment" required>
+                <option value="">Selecciona una prenda</option>
+                <option>Polerón oversize</option>
+                <option>Polera básica</option>
+                <option>Crop top</option>
+                <option>Gorro</option>
+                <option>Tote bag</option>
+                <option>Pack completo</option>
+                <option>Otro</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="custSize">Talla</label>
+              <select id="custSize" required>
+                <option value="">Selecciona talla</option>
+                <option>XS</option>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+                <option>XXL</option>
+                <option>Talla única</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="custColor">Color de prenda</label>
+              <input type="text" id="custColor" placeholder="Ej: Negro, Blanco, Café" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Tipo de personalización</label>
+            <div class="custom-type-grid">
+              <label class="type-option">
+                <input type="radio" name="custType" value="Estampado" checked />
+                <span>Estampado</span>
+              </label>
+              <label class="type-option">
+                <input type="radio" name="custType" value="Bordado" />
+                <span>Bordado</span>
+              </label>
+              <label class="type-option">
+                <input type="radio" name="custType" value="Vinilo textil" />
+                <span>Vinilo textil</span>
+              </label>
+              <label class="type-option">
+                <input type="radio" name="custType" value="Diseño completo" />
+                <span>Diseño completo</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="custText">Texto o logo personalizado</label>
+            <input type="text" id="custText" placeholder="Ej: MillesVC, tu nombre, una frase..." />
+          </div>
+
+          <div class="form-group">
+            <label for="custComments">Comentarios adicionales</label>
+            <textarea id="custComments" rows="3" placeholder="Describe el estilo, referencias, colores del diseño, cantidad, etc."></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Enviar por WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       AGENDA
+  ============================================================ -->
+  <section class="agenda" id="agenda">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Agenda</span>
+        <h2 class="section-title">Coordina tu<br /><em>asesoría</em></h2>
+        <p class="section-subtitle">Agenda una consulta, retiro presencial o asesoría de diseño. Sin costo adicional.</p>
+      </div>
+
+      <form class="agenda-form reveal" id="agendaForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="agendaName">Nombre</label>
+            <input type="text" id="agendaName" placeholder="Tu nombre completo" required />
+          </div>
+          <div class="form-group">
+            <label for="agendaService">Tipo de servicio</label>
+            <select id="agendaService" required>
+              <option value="">Selecciona un servicio</option>
+              <option>Asesoría de diseño</option>
+              <option>Retiro presencial</option>
+              <option>Consulta de tallas</option>
+              <option>Pedido para empresa / equipo</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="agendaDate">Fecha preferida</label>
+            <input type="date" id="agendaDate" required />
+          </div>
+          <div class="form-group">
+            <label for="agendaTime">Hora preferida</label>
+            <select id="agendaTime" required>
+              <option value="">Selecciona horario</option>
+              <option>09:00 — 10:00</option>
+              <option>10:00 — 11:00</option>
+              <option>11:00 — 12:00</option>
+              <option>14:00 — 15:00</option>
+              <option>15:00 — 16:00</option>
+              <option>16:00 — 17:00</option>
+              <option>17:00 — 18:00</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="agendaComment">Comentario</label>
+          <textarea id="agendaComment" rows="2" placeholder="Cuéntanos sobre tu pedido o consulta..."></textarea>
+        </div>
+        <button type="submit" class="btn-submit">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Agendar por WhatsApp
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ENVÍOS
+  ============================================================ -->
+  <section class="shipping" id="envios">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Envíos</span>
+        <h2 class="section-title">Llega a donde<br /><em>tú estés</em></h2>
+      </div>
+
+      <div class="shipping-options reveal">
+        <div class="shipping-card">
+          <div class="shipping-icon">🏠</div>
+          <h4>Retiro presencial</h4>
+          <p>Coordina un retiro en Santiago. Sin costo adicional. Confirma por WhatsApp.</p>
+          <span class="shipping-time">Mismo día o siguiente hábil</span>
+        </div>
+        <div class="shipping-card">
+          <div class="shipping-icon">🛵</div>
+          <h4>Envío local</h4>
+          <p>Despacho dentro de Santiago con courier. Seguro y rápido.</p>
+          <span class="shipping-time">24 — 48 horas</span>
+        </div>
+        <div class="shipping-card">
+          <div class="shipping-icon">📦</div>
+          <h4>Envío a regiones</h4>
+          <p>Despachamos a todo Chile vía Starken, Chilexpress o BlueExpress.</p>
+          <span class="shipping-time">3 — 5 días hábiles</span>
+        </div>
+      </div>
+
+      <!-- Timeline de pedido -->
+      <div class="order-timeline reveal">
+        <h3>Estado de tu pedido</h3>
+        <div class="timeline">
+          <div class="timeline-step active">
+            <div class="step-dot"></div>
+            <div class="step-line"></div>
+            <span class="step-num">01</span>
+            <span class="step-label">Pedido recibido</span>
+          </div>
+          <div class="timeline-step active">
+            <div class="step-dot"></div>
+            <div class="step-line"></div>
+            <span class="step-num">02</span>
+            <span class="step-label">Diseño confirmado</span>
+          </div>
+          <div class="timeline-step">
+            <div class="step-dot"></div>
+            <div class="step-line"></div>
+            <span class="step-num">03</span>
+            <span class="step-label">En producción</span>
+          </div>
+          <div class="timeline-step">
+            <div class="step-dot"></div>
+            <div class="step-line"></div>
+            <span class="step-num">04</span>
+            <span class="step-label">Enviado</span>
+          </div>
+          <div class="timeline-step">
+            <div class="step-dot"></div>
+            <div class="step-line last"></div>
+            <span class="step-num">05</span>
+            <span class="step-label">Entregado ✦</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PARA NEGOCIOS
+  ============================================================ -->
+  <section class="for-business" id="negocios">
+    <div class="section-container">
+      <div class="business-inner reveal">
+        <div class="business-text">
+          <span class="section-tag light">Para emprendedores</span>
+          <h2 class="section-title">¿Vendes por Instagram<br /><em>y pierdes pedidos<br />entre mensajes?</em></h2>
+          <p>Esta tienda web ayuda a negocios de ropa a ordenar sus pedidos, mostrar productos de forma profesional y convertir visitas de Instagram en clientes reales.</p>
+
+          <ul class="business-perks">
+            <li><span>✦</span> Catálogo claro y ordenado</li>
+            <li><span>✦</span> Pedidos directos por WhatsApp</li>
+            <li><span>✦</span> Formularios de personalización</li>
+            <li><span>✦</span> Agenda para tus clientes</li>
+            <li><span>✦</span> Mejor presentación de marca</li>
+            <li><span>✦</span> Más confianza al vender</li>
+          </ul>
+
+          <a href="#" class="btn-primary" id="btnBusiness">Quiero una tienda como esta</a>
+        </div>
+
+        <div class="business-visual">
+          <div class="phone-mockup">
+            <div class="phone-frame">
+              <div class="phone-screen">
+                <div class="mock-ig-header">
+                  <div class="mock-avatar"></div>
+                  <span>millesvc.store</span>
+                  <div class="mock-dots">···</div>
+                </div>
+                <div class="mock-product-img">
+                  <svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="160" height="160" fill="#111"/>
+                    <path d="M35 55 L15 76 L8 130 L22 133 L25 158 L135 158 L138 133 L152 130 L145 76 L125 55 C118 48 108 42 100 40 L90 38 C87 50 82 56 77 59 C72 56 67 50 64 38 L54 40 C46 42 36 48 35 55Z" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="0.8"/>
+                    <text x="80" y="110" text-anchor="middle" font-family="Georgia" font-size="10" fill="#C8A96A" letter-spacing="3">MVC</text>
+                  </svg>
+                </div>
+                <div class="mock-product-info">
+                  <strong>Polerón Oversize</strong>
+                  <span>$24.990 CLP</span>
+                </div>
+                <div class="mock-btn">Personalizar →</div>
+                <div class="mock-tags">
+                  <span>#ropa</span><span>#custom</span><span>#chile</span>
+                </div>
+              </div>
+            </div>
+            <div class="phone-glow"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIOS
+  ============================================================ -->
+  <section class="testimonials" id="testimonios">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Testimonios</span>
+        <h2 class="section-title">Lo que dicen<br /><em>nuestros clientes</em></h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Antes perdía pedidos entre mensajes de Instagram. Ahora mis clientes llenan el formulario y todo queda ordenado. Multiplicó mis ventas en el primer mes."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar av1">SP</div>
+            <div>
+              <strong>Sofía Pacheco</strong>
+              <span>Polerones La Reina — Santiago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Tengo una marca de bordados y esta web me dio una imagen mucho más profesional. Mis clientes confían más al ver el catálogo completo con precios claros."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar av2">MR</div>
+            <div>
+              <strong>Martina Rojas</strong>
+              <span>Bordados Martina — Valparaíso</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Somos una marca streetwear emergente y necesitábamos una presencia digital real. Esta demo nos mostró exactamente lo que necesitábamos para lanzar."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar av3">DV</div>
+            <div>
+              <strong>Diego Valenzuela</strong>
+              <span>Marca Pared Studio — Concepción</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA FINAL
+  ============================================================ -->
+  <section class="cta-final" id="contacto">
+    <div class="cta-bg">
+      <div class="cta-grain"></div>
+    </div>
+    <div class="section-container">
+      <div class="cta-content reveal">
+        <span class="section-tag light">— Empieza hoy</span>
+        <h2 class="cta-title">Convierte tus mensajes<br /><em>de Instagram en<br />pedidos reales.</em></h2>
+        <p>Una tienda web profesional puede ayudarte a vender mejor, responder más rápido y mostrar tu marca con más confianza.</p>
+        <div class="cta-actions">
+          <a href="#" class="btn-primary" id="btnCtaStore">Pedir mi tienda web</a>
+          <a href="#catalogo" class="btn-secondary">Ver catálogo demo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#inicio" class="nav-logo">
+          <span class="logo-milles">Milles</span><span class="logo-vc">VC</span>
+          <span class="logo-sub">Custom Store</span>
+        </a>
+        <p>Ropa personalizada para marcas, equipos y personas con estilo. Diseñado con amor en Chile.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="TikTok">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.28 6.28 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.85 4.85 0 01-1.01-.07z"/></svg>
+          </a>
+          <a href="#" aria-label="WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h5>Navegación</h5>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#personalizar">Personalizar</a></li>
+          <li><a href="#agenda">Agenda</a></li>
+          <li><a href="#envios">Envíos</a></li>
+          <li><a href="#negocios">Para Negocios</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h5>Productos</h5>
+        <ul>
+          <li><a href="#catalogo">Polerones</a></li>
+          <li><a href="#catalogo">Poleras</a></li>
+          <li><a href="#catalogo">Gorros</a></li>
+          <li><a href="#catalogo">Tote Bags</a></li>
+          <li><a href="#catalogo">Packs</a></li>
+          <li><a href="#catalogo">Ropa para parejas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="#">WhatsApp</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#agenda">Agendar visita</a></li>
+          <li><a href="#envios">Seguir pedido</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Demo creada por <strong>MillesVC Studio</strong> — Desarrollo de páginas web que convierten visitantes en clientes.</p>
+      <p>© 2025 MillesVC Custom Store. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a href="#" class="whatsapp-float" id="whatsappFloat" aria-label="Contactar por WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>
